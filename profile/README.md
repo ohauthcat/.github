@@ -10,13 +10,16 @@ Website: [ohauthcat.com](https://ohauthcat.com) · Docs: [docs.ohauthcat.com](ht
 
 ## Repositories here
 
-These are public release mirrors of the official SDKs. Each release is published here from our source repository.
+Public release repositories. Each release is published here from our source repository.
 
 | Repository | What it is |
 |---|---|
-| [sdk-go](https://github.com/oh-auth-cat/sdk-go) | Go SDK (`ohauthcat.com/sdk-go`) |
-| [sdk-php](https://github.com/oh-auth-cat/sdk-php) | PHP SDK |
-| [sdk-swift](https://github.com/oh-auth-cat/sdk-swift) | Swift SDK |
+| [terraform-provider-ohauthcat](https://github.com/ohauthcat/terraform-provider-ohauthcat) | Terraform provider: environments, organizations, SSO connections and directories as code. On the [Terraform Registry](https://registry.terraform.io/providers/ohauthcat/ohauthcat/latest) as `ohauthcat/ohauthcat`. Open source (MPL-2.0). |
+| [cli](https://github.com/ohauthcat/cli) | Releases of the `ohauthcat` command-line tool: binaries, checksums and signatures |
+| [homebrew-tap](https://github.com/ohauthcat/homebrew-tap) | Homebrew tap for the CLI: `brew install ohauthcat/tap/ohauthcat` |
+| [sdk-go](https://github.com/ohauthcat/sdk-go) | Go SDK (`ohauthcat.com/sdk-go`) |
+| [sdk-php](https://github.com/ohauthcat/sdk-php) | PHP SDK |
+| [sdk-swift](https://github.com/ohauthcat/sdk-swift) | Swift SDK |
 
 SDKs for other languages are listed in the [docs](https://docs.ohauthcat.com).
 
